@@ -1,0 +1,128 @@
+/* Fundo da página */
+body {
+    margin: 0;
+    font-family: 'DM Serif Display' serif;
+    color: #5a3e32;
+
+    background-color: #b9d9e8;
+
+    /* Bolinhas azuis */
+    background-image: radial-gradient(#a2ccdd 2px, transparent 2px);
+    background-size: 25px 25px;
+}
+
+/* Menu */
+.navbar {
+    background-color: #6b4435;
+    padding: 15px 0;
+}
+
+/* Logo */
+.navbar-brand {
+    font-size: 30px;
+}
+
+/* Links */
+.nav-link {
+    color: #f5e6d3 !important;
+    margin: 0 8px;
+    font-size: 16px;
+}
+
+/* Mouse sobre o link */
+.nav-link:hover {
+    color: #d9b48c !important;
+}
+
+/* Página atual */
+.nav-link.active {
+    color: #e0b98b !important;
+    font-weight: bold;
+}
+
+/* Botão do menu no celular */
+.navbar-toggler {
+    border-color: #f5e6d3;
+}
+
+.navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+h1{
+    color: #6b4435;
+    font-size: 80px;
+    font-family:'Great Vibes', cursive ;
+    text-align: center;}
+
+.decoracao {
+    color: #6b4435;
+    font-size: 25px;
+
+}
+.conteudo-inicial {
+    width: 100%;
+    text-align: center;
+}
+
+.descricao {
+    font-size: 20px;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.decoracao {
+    text-align: center;
+}
+.titulo-pagina {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.intro-entradas {
+    max-width: 700px;
+    margin: 20px auto 40px;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+
+.entrada {
+    background-color: #f5e6d3;
+    padding: 25px;
+    border-radius: 12px;
+    height: 100%;
+
+    text-align: center;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+
+.entrada h2 {
+    color: #6b4435;
+    font-family: 'DM Serif Display', serif;
+    font-size: 25px;
+}
+
+
+.entrada p {
+    color: #5a3e32;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+
+.entrada span {
+    display: block;
+
+    color: #6b4435;
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 22px;
+    font-weight: bold;
+
+    margin-top: 15px;
+}
