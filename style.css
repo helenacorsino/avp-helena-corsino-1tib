@@ -4,19 +4,15 @@ body {
     color: #5a3e32;
 
     background-color: #b9d9e8;
-
-    /* Bolinhas azuis */
     background-image: radial-gradient(#a2ccdd 2px, transparent 2px);
     background-size: 25px 25px;
 }
 
-/* Menu */
 .navbar {
     background-color: #6b4435;
     padding: 15px 0;
 }
 
-/* Logo */
 .navbar-brand {
     font-size: 30px;
 }
@@ -124,4 +120,9 @@ h1{
     font-weight: bold;
 
     margin-top: 15px;
+}
+
+.ft.ra {
+ border-radius: 20px;
+
 }
